@@ -1,6 +1,6 @@
-# Classic Games Collection Privacy Policy
+# Classic Games Privacy Policy
 
-This repository hosts the public privacy policy for Classic Games Collection.
+This repository hosts the public privacy policy for Classic Games.
 
 Privacy policy URL:
 
